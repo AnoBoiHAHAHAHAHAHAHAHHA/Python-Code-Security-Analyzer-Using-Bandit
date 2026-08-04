@@ -1,0 +1,8 @@
+-py --version 3.14.1
+-py -m pip install --upgrade pip
+-py -m pip install bandit
+-py -m bandit --version
+
+
+-cd path\to\your\project
+-py -m bandit -r test.py
